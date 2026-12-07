@@ -28,7 +28,13 @@
       enableZshIntegration = true;
 
       # REF: https://github.com/alexpasmantier/television/blob/main/.config/config.toml
-      # settings = { };
+      settings = {
+        keybindings = {
+          "alt-h" = "toggle_help";
+        };
+
+        ui.theme = "gruvbox-dark";
+      };
     };
 
     zsh.shellAliases = lib.mkIf config.programs.zsh.enable {
