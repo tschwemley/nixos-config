@@ -65,7 +65,9 @@ in
       in
       {
         intelephense_license = mkSecret "intelephense_license";
-        openrouter_nvim_api_key = mkSecret "openrouter_api_key";
+
+        # TODO: create a new nvim api key when/if adding a neovim specific plugin for ai
+        # openrouter_nvim_api_key = mkSecret "openrouter_api_key";
       };
   };
 }

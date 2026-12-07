@@ -14,8 +14,6 @@
       _children = (import ./window-rules.nix);
 
       gestures.hot-corners.off = { };
-
-      # debug.disable-cursor-plane = true;
     };
 
     systemd.enable = lib.mkDefault false;

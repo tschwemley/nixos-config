@@ -14,9 +14,7 @@
     enableZshIntegration = config.programs.zsh.enable;
 
     initLua = /* lua */ ''
-      require("full-border"):setup {
-        set = "rounded"; -- or plain
-      }
+      require("full-border"):setup { set = "rounded"; }
 
 
       th.dupes = th.dupes or {}

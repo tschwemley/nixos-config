@@ -8,8 +8,6 @@
 
   home = {
     packages = with pkgs; [
-      nautilus
-
       wl-clipboard
       wl-ocr
       wlr-randr
