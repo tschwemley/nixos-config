@@ -47,6 +47,15 @@
 
   Preferences = import ./preferences.nix;
 
+  SearchEngines.Remove = [
+    "Bing"
+    "DuckDuckGo"
+    "eBay"
+    "Google"
+    "Perplexity"
+    "Wikipedia"
+  ];
+
   UserMessaging = {
     ExtensionRecommendations = false;
     FeatureRecommendations = false;
