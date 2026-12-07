@@ -27,8 +27,14 @@ nbuild() {
 # }
 
 npfgit() {
-	echo "use nurl <url> [rev] instead"
-	exit 1
+	local url="${1:""}"
+	local rev="${2:""}"
+
+	[[ -z "$url" ]] && echo "No url passed." && exit
+
+	nurl $url $rev 2>/dev/null | wl-copy && echo -e "\n$(wl-paste)"
+
+	echo -e "\nCopied the fetched src to the clipboard."
 }
 # TODO: remove this
 # npfgit() {
