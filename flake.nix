@@ -162,7 +162,7 @@
 
     niri = {
       url = "github:niri-wm/niri";
-      inputs.nixpkgs.follows = "nixpkgs";
+      # inputs.nixpkgs.follows = "nixpkgs";
     };
 
     nixcord = {
