@@ -6,7 +6,6 @@
 }:
 {
   imports = with self.inputs; [
-    dfiles.homeModules.dux-files
     dsearch.homeModules.dsearch
     dms.homeModules.dank-material-shell
     dms-plugin-registry.homeModules.default
@@ -52,10 +51,6 @@
     };
 
     dsearch = {
-      enable = true;
-    };
-
-    dux-files = {
       enable = true;
     };
   };
