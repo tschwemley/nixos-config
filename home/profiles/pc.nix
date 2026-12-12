@@ -31,7 +31,8 @@
     ../programs/wayland
     ../programs/zathura.nix
 
-    ../services/hermes-agent.nix
+    # TODO: remove if not keeping long-term
+    # ../services/hermes-agent.nix
     ../services/kdeconnect.nix
     ../services/mpris-proxy.nix
     ../services/udiskie.nix

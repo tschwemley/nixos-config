@@ -1,7 +1,6 @@
 { pkgs, ... }:
 {
   imports = [
-    ./ollama.nix
     ./pi-coding-agent.nix
   ];
 

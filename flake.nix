@@ -162,7 +162,7 @@
 
     niri = {
       url = "github:niri-wm/niri";
-      # inputs.nixpkgs.follows = "nixpkgs";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     nixcord = {
@@ -197,11 +197,11 @@
     # imports below here are server-specific imports for schwem.io
     #  TODO: make them into a single repo
 
-    # try removal if upstream fixes BUG: https://github.com/httpjamesm/AnonymousOverflow/issues/175
-    anonymous-overflow = {
-      url = "git+https://git.schwem.io/schwem/anonymous-overflow";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # # try removal if upstream fixes BUG: https://github.com/httpjamesm/AnonymousOverflow/issues/175
+    # anonymous-overflow = {
+    #   url = "git+https://git.schwem.io/schwem/anonymous-overflow";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
 
     nix-private = {
       url = "git+https://git.schwem.io/schwem/nix-private?ref=refactor";

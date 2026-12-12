@@ -6,18 +6,26 @@
 
     models = {
       providers = {
-        ollama = {
+        llama-cpp = {
           api = "openai-completions";
-          apiKey = "ollama";
-          baseUrl = "http://localhost:11434/v1";
+          # llama-server has no auth; the key just has to be non-empty.
+          apiKey = "none";
+          baseUrl = "http://127.0.0.1:4141/v1";
           models = [
             {
-              id = "llama3.1:8b";
+              # Matches services.llama-cpp.settings.alias in
+              # nixos/services/llama-cpp.nix
+              id = "qwen4-35b-a3b";
             }
           ];
         };
 
       };
+    };
+
+    settings = {
+      defaultModel = "qwen4-35b-a3b";
+      defaultProvider = "llama-cpp";
     };
   };
 
