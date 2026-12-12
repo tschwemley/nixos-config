@@ -5,7 +5,6 @@ writeScriptBin "nix-update-all" /* sh */ ''
       | sed 's|^packages/||; s|\.nix$||; s|/|.|g')
   for package in $packages
   do 
-    echo $package
     nix-update "$package" --flake
   done
 ''
