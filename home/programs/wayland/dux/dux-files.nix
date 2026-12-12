@@ -1,7 +1,7 @@
 { self, ... }: {
   imports = [ self.inputs.dfiles.homeModules.dux-files ];
 
-  dux-files = {
+  programs.dux-files = {
     enable = true;
 
     # Serve other apps' open and save dialogs
