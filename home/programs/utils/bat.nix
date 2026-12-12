@@ -1,6 +1,6 @@
 { pkgs, ... }:
 let
-  bat-help = pkgs.writeShellScriptBin "bh" "$@ --help | bat -l man";
+  bat-help = pkgs.writeShellScriptBin "bh" "$@ --help | bat -pl man";
 in
 {
   home = {
