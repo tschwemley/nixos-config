@@ -5,7 +5,8 @@
   ...
 }:
 let
-  pkg = self.inputs.anonymous-overflow.packages.${pkgs.stdenv.hostPlatform.system}.default;
+  # pkg = self.inputs.anonymous-overflow.packages.${pkgs.stdenv.hostPlatform.system}.default;
+  pkg = pkgs.anonymous-overflow;
 
   runDir = "/var/run/anonymous-overflow";
   stateDir = "/var/lib/anonymous-overflow";
