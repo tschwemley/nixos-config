@@ -1,8 +1,9 @@
 self: pkgs: with pkgs; {
   android = import ./android pkgs;
+  anonymous-overflow = callPackage ./anonymous-overflow.nix { };
   azeron-software = callPackage ./azeron-software.nix { };
   dumb = callPackage ./dumb.nix { };
-  extraVimPlugins = import ./vim-plugins pkgs;
+  extraVimPlugins = import ./vimPlugins pkgs;
   json2go = callPackage ./json2go.nix { };
   nrepl = callPackage ./nrepl.nix { };
   raindrop = callPackage ./raindrop.nix { };
@@ -13,7 +14,7 @@ self: pkgs: with pkgs; {
   videoduplicatefinder = callPackage ./videoduplicatefinder { };
   wezterm-nvim-navigator = callPackage ./wezterm-nvim-navigator.nix { };
   wl-ocr = callPackage ./wl-ocr.nix { };
-  yaziPlugins = import ./yazi-plugins pkgs;
+  yaziPlugins = import ./yaziPlugins pkgs;
 
   # stoat-server = callPackage ./stoat/stoat-server.nix { };
   # zulip-server = callPackage ./zulip-server.nix { };

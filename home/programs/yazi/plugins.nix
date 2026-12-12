@@ -6,5 +6,6 @@ yaziPlugins: {
     dupes
     full-border
     glow
+    rich-preview
     ;
 }

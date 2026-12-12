@@ -1,6 +1,7 @@
 { pkgs, ... }:
 {
   buildHost = pkgs.callPackage ./build-host.nix { };
+  nix-update-all = pkgs.callPackage ./nix-update-all.nix { };
   rotateSecrets = pkgs.callPackage ./rotate-secrets.nix { };
 }
 

@@ -6,13 +6,13 @@
 }:
 mkYaziPlugin {
   pname = "f3d-preview.yazi";
-  version = "0-unstable-2026-01-28";
+  version = "0-unstable-2026-07-29";
 
   src = fetchFromGitHub {
     owner = "ruudjhuu";
     repo = "f3d-preview.yazi";
-    rev = "76d115d94280828a2116aab3a46e43538f291331";
-    hash = "sha256-katk13VE8J/Gn7N2Ez30/Xq0ldBV3yP2kowA0qVWYEg=";
+    rev = "33ce345816146461a41c0cdf4892d905fe683c63";
+    hash = "sha256-a/8pHs6EfJz066OTgAZ2H4lKuTw9b3MD6olabtiUKpQ=";
   };
 
   passthru.updateScript = nix-update-script { };
