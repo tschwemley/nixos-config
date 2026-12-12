@@ -11,10 +11,8 @@ in
       disko
       git
       home-manager
-      nix-init
       nixfmt
       nix-output-monitor
-      nix-prefetch-scripts
       nix-tree
       nix-update
       nurl
@@ -22,6 +20,7 @@ in
 
       # scripts
       scripts.buildHost
+      scripts.nix-update-all
       scripts.rotateSecrets
 
       # TODO: Testing... remove if not keeping (01/20/26)
