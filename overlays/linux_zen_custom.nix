@@ -1,3 +1,4 @@
+# BUG: custom patch to fix kernel panic for amdgpu introduced ~11/21 test periodically and remove when fixed
 final: prev: {
   linux_zen_custom =
     let
