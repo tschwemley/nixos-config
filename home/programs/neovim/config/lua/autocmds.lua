@@ -1,3 +1,27 @@
+-- Clear search highlighting 3 seconds after a search, so it doesn't linger.
+local nohlsearch_timer = nil
+vim.api.nvim_create_autocmd("CmdlineLeave", {
+	callback = function()
+		if vim.v.hlsearch ~= 1 then
+			return
+		end
+		local ok, reg = pcall(vim.fn.getreg, "/")
+		if not ok or reg == "" then
+			return
+		end
+		if nohlsearch_timer then
+			nohsearch_timer:stop()
+			nohsearch_timer = nil
+		end
+		nohsearch_timer = vim.defer_fn(function()
+			if vim.v.hlsearch == 1 then
+				vim.cmd("nohlsearch")
+			end
+			nohsearch_timer = nil
+		end, 3000)
+	end,
+})
+
 -- Start with telescope file picker open, unless viewing a man page
 -- vim.api.nvim_create_autocmd("VimEnter", {
 -- 	callback = function()

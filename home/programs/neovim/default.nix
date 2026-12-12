@@ -1,8 +1,4 @@
-{
-  self,
-  lib,
-  ...
-}:
+{ lib, ... }:
 {
   imports = [
     # ./env.nix
