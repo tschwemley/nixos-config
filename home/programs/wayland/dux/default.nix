@@ -5,10 +5,12 @@
   ...
 }:
 {
-  imports = with self.inputs; [
-    dsearch.homeModules.dsearch
-    dms.homeModules.dank-material-shell
-    dms-plugin-registry.homeModules.default
+  imports = [
+    ./dux-files.nix
+
+    self.inputs.dsearch.homeModules.dsearch
+    self.inputs.dms.homeModules.dank-material-shell
+    self.inputs.dms-plugin-registry.homeModules.default
   ];
 
   programs = {

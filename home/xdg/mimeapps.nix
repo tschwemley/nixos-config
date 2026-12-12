@@ -40,9 +40,7 @@ let
   associations = builtins.mapAttrs (_: v: (map (e: "${e}.desktop") v)) (
     {
       # "text/plain" = [ "nvim" ];
-      # org.pwmt.zathura
-      "pdf" = [ "zathura" ];
-      "application/pdf" = [ "zathura" ];
+      "application/pdf" = [ "org.pwmt.zathura" ];
       "text/plain" = [ "nvim.desktop" ];
       "inode/directory" = [ "yazi" ];
     }
@@ -52,8 +50,12 @@ let
   );
 in
 {
-  xdg.mimeApps = {
-    enable = true;
-    defaultApplications = associations;
+  xdg = {
+    configFile."mimeapps.list".force = true;
+
+    mimeApps = {
+      enable = true;
+      defaultApplications = associations;
+    };
   };
 }
