@@ -89,7 +89,7 @@ in
 
       # ExecStart = "${pkgs.oidcproxy}/bin/oidcproxy -e ${config.sops.secrets.oidcproxy_env.path} -r ${rbacFile.outPath} -d";
       # ExecStart = "${lib.getExe pkgs.oidcproxy} -e ${config.sops.secrets.oidcproxy.path} -r ${rbacFile} -d";
-      ExecStart = "${lib.getExe pkgs.oidcproxy} -r ${rbacFile} -d";
+      ExecStart = "${pkgs.oidcproxy}/bin/oidcproxy -r ${rbacFile} -d";
       EnvironmentFile = config.sops.secrets.oidcproxy.path;
       Restart = "on-failure";
       RestartSec = 30;
