@@ -15,6 +15,11 @@
       enable = true;
       wayland = true;
 
+      enabledCustomApps = with spicePkgs.apps; [
+        lyricsPlus
+        marketplace
+      ];
+
       enabledExtensions = with spicePkgs.extensions; [
         # allOfArtist
         # autoSkip
@@ -34,9 +39,9 @@
         # seekSong
         # showQueueDuration
         # shuffle
-        # songStats
+        songStats
         # starRatings
-        # trashbin
+        trashbin
         # wikify
         # writeify
       ];
