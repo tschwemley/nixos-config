@@ -14,16 +14,16 @@
 }:
 rustPlatform.buildRustPackage {
   pname = "redlib";
-  version = "ship-2026-11-09-692339c";
+  version = "ship-2026-11-12-48d1cd0-unstable-2026-11-28";
 
   src = fetchFromGitHub {
     owner = "agandhi4";
     repo = "redlib";
-    rev = "692339c23f2e09290173fb7c2fee5f53d0ece3a1";
-    hash = "sha256-mhF/gpiCSmbtIQnRyJXkX9IgaSATRhVPJP/1PVuGo2Q=";
+    rev = "9f82af572c2d3e295ff1fe5abb54d6164412b1a0";
+    hash = "sha256-hC//jtMs5WupLe52bcfmHRCLQaTZBdiCQYxUKhz+QUc=";
   };
 
-  cargoHash = "sha256-tY+e6JWFVyKGNuDcxmomuWxpW5pqvhFCsGNLODUccKs=";
+  cargoHash = "sha256-vJs76Adi8rpOObqs9//oRTGii/vu8E1a1PVHGs8SPUc=";
 
   nativeBuildInputs = [
     cmake
